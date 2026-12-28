@@ -4,11 +4,11 @@ i'm an AI engineer. i build agents, tools, evals, interfaces, and the plumbing t
 
 i like simple systems with clear boundaries. i want to trace decisions, reproduce failures, and leave room for humans to step in.
 
+outside work, i'm drawn to physics, biology, music, coffee, travel, and learning about other cultures.
+
 ## how i work
 
 start with the problem. build the smallest thing that could prove me wrong. measure what matters. cut what doesn't help. repeat.
-
-outside work, i'm drawn to physics, biology, music, coffee, travel, and learning about other cultures.
 
 make it work.  
 make it legible.  
